@@ -48,7 +48,7 @@ abaixo e no `LEIA-ME.md` da pasta.
 
 | Módulo | Para que serve | O que precisa | Situação | Baixar |
 |---|---|---|---|---|
-| [**Pré-audiência**](preaudi/LEIA-ME.md) | Você anexa as peças do processo e recebe um painel em HTML para a audiência de instrução: incontroversos × controvertidos com ônus da prova, mapa de provas e roteiro de perguntas por depoente. | Claude com plano pago (o Pro serve) e execução de código e criação de arquivos ligada | pré-lançamento (grupo de teste) | [preaudi.zip](https://github.com/jaa41/o-cortex/releases/tag/preaudi-v0.8.0) |
+| [**Pré-audiência**](preaudi/LEIA-ME.md) | Você anexa as peças do processo e recebe um painel em HTML para a audiência de instrução: incontroversos × controvertidos com ônus da prova, mapa de provas e roteiro de perguntas por depoente. | Claude com plano pago (o Pro serve) e execução de código e criação de arquivos ligada | pré-lançamento (grupo de teste) | [preaudi.zip](https://github.com/jaa41/o-cortex/releases/tag/preaudi-v0.8.1) |
 
 Cada pasta tem um `LEIA-ME.md` com o passo a passo do módulo.
 
