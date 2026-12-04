@@ -19,7 +19,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 MODELO = AQUI.parent / "assets" / "preaudi.html"
 
-VERSAO = "0.8.2"
+VERSAO = "0.8.3"
 CREDITO = {"texto": f"PreAudi {VERSAO} — painel de acompanhamento de audiências · desenvolvido por Jorge Araujo",
            "contato": "https://direi.to/contato"}
 

@@ -32,13 +32,26 @@ JSON; o `scripts/montar.py` o encaixa no modelo `assets/preaudi.html`. **Nunca e
    peça, e leia em partes; página escaneada, leia como imagem. Documentos juntados (contracheques, cartões
    de ponto, fotos) não se leem inteiros: basta saber que existem e o que provam. Volume grande demais:
    diga isso e peça só inicial, contestação, réplica e atas.
+   Para cada prova documental usada no painel, anote seu ID PJe e a folha pertinente. Se houve juntada
+   após a contestação, identifique a peça de juntada e procure manifestação posterior da parte contrária
+   sobre aquele documento.
 3. **Pedido × defesa**, pedido por pedido:
    - **Incontroverso**: fato admitido; fato não impugnado especificamente (art. 341 do CPC c/c art. 769 da
      CLT); matéria só de direito.
    - **Controvertido**: fato negado com impugnação específica; versão divergente; matéria que depende de
      prova.
+   - **Autenticidade de documento juntado após a contestação**: sem manifestação posterior da outra
+     parte sobre o documento, mantenha a autenticidade fora de `incontroversos`. A contestação anterior
+     à juntada não é resposta ao documento. Registre no mapa a juntada e a ausência de manifestação
+     localizada. Se os autos não comprovarem intimação ou prazo, indique o que precisa ser conferido.
+     Trate a autenticidade do documento e a prova do fato discutido como questões distintas
+     (CPC, arts. 436 e 437, § 1º).
 4. **Ônus da prova** de cada controvertido, por `references/onus-prova.md`.
-5. **Mapa de provas**: um item por controvertido, com estado e providência.
+5. **Mapa de provas**: um item por controvertido, com estado e providência. Na coluna **Prova**, escreva o
+   ID PJe e a folha de **cada** documento citado no próprio item, no formato `Mensagens, id abc1234, fl. 6`.
+   Se faltar algum localizador, indique qual não foi localizado e use a página do PDF, se identificável.
+   Antes de gerar, confirme as referências no PDF e confira se a autenticidade de documentos posteriores
+   sem manifestação da parte contrária ficou fora dos incontroversos.
 5-bis. **Proposta de acordo**, mínimo e máximo, pelo método de `references/dados-preaudi.md`
    (campo `conciliacao`): valor de cada pedido na inicial; risco para a reclamada (provável, incerta,
    improvável) pelo ônus e pela prova; mínimo = prováveis, máximo = prováveis + incertos. Nada estimado
