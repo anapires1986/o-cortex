@@ -20,7 +20,7 @@ HTML** para abrir no navegador, no computador ou no tablet da sala de audiência
 ## Instalar (uma vez só)
 
 1. Em **Releases** (coluna da direita desta página), baixe o **`preaudi.zip`**. Não descompacte.
-2. No claude.ai, vá em **Configurações → Capacidades → Skills** e envie o `.zip`.
+2. No claude.ai, abra **Personalizar → Skills**, clique em **+ → Criar skill → Enviar uma skill** e selecione o `.zip`.
 3. Deixe a skill **ligada**.
 
 ## Usar

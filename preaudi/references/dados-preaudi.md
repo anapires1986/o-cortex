@@ -22,7 +22,7 @@ O painel é um modelo HTML fixo. O que muda de processo para processo é só est
 | `reus` | lista de objetos | `{nome, papel}` |
 | `resumo` | texto | o caso em um parágrafo |
 | `contrato` | lista de pares | `[rótulo, valor]` — admissão, demissão, função, salário, tipo de rescisão… |
-| `incontroversos` | lista de pares | `[fato, fonte]` — fonte: "admitido na contestação", "não impugnado", "matéria de direito" |
+| `incontroversos` | lista de pares | `[fato, fonte]` — fonte: "admitido na contestação", "fato não impugnado especificamente", "matéria de direito". Exclua a autenticidade de documento juntado após a contestação sem manifestação posterior da outra parte. |
 | `controvertidos` | lista de objetos | ver abaixo |
 | `provas` | lista de quíntuplas | ver abaixo |
 | `roteiro` | lista de objetos | ver abaixo |
@@ -63,12 +63,17 @@ Uma entrada por parte. O `papel` é livre — `"reclamante"`, `"reclamada"`, `"t
 ### `provas` — o mapa de provas
 
 ```json
-"provas": [["Horas extraordinárias", "cartões-ponto", "parcial", "reu", "faltam 2023-2024"]]
+"provas": [["Horas extraordinárias", "Mensagens, id abc1234, fl. 6, juntadas em réplica (id def5678, fl. 5). Sem manifestação posterior da reclamada localizada.", "parcial", "autor", "Conferir a oportunidade de manifestação sobre as mensagens e colher a prova oral sobre a jornada."]]
 ```
 
 Ordem fixa: `[tema, prova, estado, ônus, providência]`. Um item para **cada** ponto controvertido.
 `estado` só aceita `completa`, `parcial`, `pendente` ou `dispensada`. O ônus aceita também `"—"` (nas
 dispensadas).
+
+Na coluna `prova`, cite cada documento disponível pelo nome, **ID PJe e folha** (`fl.` ou `fls.`),
+mesmo que já tenha sido citado em outra aba. Se o ID ou a folha não estiver identificado, diga qual
+está ausente. Em PDFs sem folha dos autos, informe `p. … do PDF` quando localizável. Para prova a
+produzir, descreva a pendência sem criar um localizador.
 
 ### `roteiro` — perguntas por depoente
 
@@ -119,6 +124,9 @@ acordo — mínimo e máximo**.
    - **incerta**: depende da prova oral ou da perícia;
    - **improvável**: ônus do reclamante sem indício nos autos, ou prova documental da ré não impugnada.
      Fica **fora da faixa**, mas aparece no quadro (o juiz vê o que ficou de fora).
+   - Para os critérios que dependem de documento não impugnado, primeiro verifique o registro do
+     contraditório. Se o documento foi juntado após a contestação e não houver manifestação posterior
+     localizada, avalie o risco pelos demais elementos do acervo.
 3. **Mínimo = soma dos prováveis. Máximo = prováveis + incertos.** As duas linhas começam com "Mínimo" e
    "Máximo" (o painel as destaca). Honorários do perito, pelo valor pedido, em linha própria, fora das somas.
 4. `observacoes`: o que pesa para a proposta, em uma ou duas frases, e a ressalva de que os valores são os da

@@ -26,14 +26,15 @@ Extrair:
 - **Mérito por tema**: para CADA tema, a posição da defesa:
   - **Impugna**: nega o fato com argumentos específicos
   - **Confessa**: admite o fato (expressa ou tacitamente)
-  - **Silencia**: não se manifesta sobre o ponto (= confissão ficta, art. 341, CPC)
+  - **Silencia**: não responde especificamente a uma alegação fática que já constava da inicial
 - **Fatos admitidos**: lista de fatos expressamente admitidos
 - **Documentos mencionados**: que a defesa apresenta ou menciona
 - **Pedidos da defesa**: improcedência, justiça gratuita, compensações
 
 **Atenção especial:**
-- Impugnação genérica equivale a não impugnação (art. 341, CPC)
-- Distinguir confissão expressa de silêncio — ambos geram incontroverso, mas com pesos diferentes
+- Ao classificar alegações fáticas, distinga admissão expressa de ausência de impugnação específica e
+  observe as exceções do art. 341 do CPC. Para documentos, verifique separadamente se houve manifestação
+  sobre admissibilidade, autenticidade, falsidade ou conteúdo (CPC, art. 436).
 - Identificar teses defensivas específicas (ex: "admite a dispensa mas alega justa causa")
 
 ## Réplica
@@ -43,8 +44,14 @@ Extrair:
 - **Impugnações às preliminares**: resposta a cada preliminar da defesa
 - **Fatos novos**: alegações que surgem pela primeira vez
 - **Contradições apontadas**: entre contestação e documentos
-- **Documentos novos**: se houver
+- **Documentos novos**: título, ID PJe e folha pertinente, peça em que foram juntados, eventual intimação
+  e manifestação posterior da contraparte localizada, com ID e folha quando disponíveis.
 - **Observações**: refinamentos de pedidos, esclarecimentos
+
+**Juntada posterior à contestação:** aplique a mesma conferência à réplica e a qualquer peça posterior.
+Se não localizar manifestação da outra parte sobre o documento, registre isso no mapa de provas.
+Mantenha a autenticidade fora dos pontos incontroversos. Registre separadamente se há informação sobre
+intimação ou prazo (CPC, art. 437, § 1º).
 
 ## Ata de Audiência
 
