@@ -96,7 +96,7 @@ acordo — mínimo e máximo**.
 ```json
 "conciliacao": {
   "quadro": [
-    ["Horas extraordinárias — provável (ré não juntou cartões; Súmula 338, I, do TST)", "R$ 18.400,00"],
+    ["Horas extraordinárias — provável (ré deixou de apresentar, sem justificativa, os cartões exigidos pelo art. 74, § 2º, da CLT para o estabelecimento com mais de 20 trabalhadores)", "R$ 18.400,00"],
     ["Diferenças de comissões — incerta (depende da prova oral)", "R$ 9.000,00"],
     ["Dano moral — improvável (ônus do reclamante, sem indício nos autos): fora da faixa", "R$ 15.000,00"],
     ["Honorários pedidos pelo perito (quem paga depende do resultado)", "R$ 3.500,00"],
@@ -114,7 +114,7 @@ acordo — mínimo e máximo**.
    entra com `"valor não indicado na inicial"` e fica fora das somas. Não estime valor que os autos não dão.
 2. **Risco de cada pedido para a reclamada**, pelo ônus e pelo mapa de provas, uma palavra no rótulo, com o
    motivo entre parênteses:
-   - **provável**: incontroverso; ou ônus da ré sem a prova que lhe cabia nos autos (cartões não juntados,
+   - **provável**: incontroverso; ou ônus da ré sem a prova que lhe cabia nos autos (cartões de apresentação obrigatória não juntados sem justificativa,
      recibo ausente); ou prova documental do reclamante não impugnada;
    - **incerta**: depende da prova oral ou da perícia;
    - **improvável**: ônus do reclamante sem indício nos autos, ou prova documental da ré não impugnada.
