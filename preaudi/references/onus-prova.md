@@ -12,8 +12,8 @@
 
 | Situação | Ônus | Fundamento |
 |----------|------|------------|
-| Horas extras (empresa com +10 empregados) | RECLAMADO | Súmula 338, I, TST |
-| Horas extras (empresa com até 10 empregados) | RECLAMANTE | Art. 818, I, CLT |
+| Horas extras (estabelecimento com mais de 20 trabalhadores) | RECLAMADO quanto à apresentação dos controles obrigatórios. A ausência injustificada pode gerar presunção relativa da jornada alegada. Havendo registros idôneos, cabe ao RECLAMANTE provar o trabalho além do registrado. | Arts. 74, § 2º, e 818, I, da CLT. Súmula 338, I, do TST quanto à presunção relativa. |
+| Horas extras (estabelecimento com até 20 trabalhadores) | RECLAMANTE quanto ao trabalho extraordinário, pela regra geral. A ausência de cartões, por si só, não gera presunção de jornada. | Arts. 74, § 2º, e 818, I, da CLT. |
 | Jornada externa incompatível com controle (art. 62, I) | RECLAMADO (provar a incompatibilidade) | Art. 818, II, CLT |
 | Cargo de confiança / gestão (art. 62, II) | RECLAMADO | Art. 818, II, CLT |
 | Trabalho em regime de sobreaviso | RECLAMANTE | Súmula 428, TST |
@@ -21,6 +21,8 @@
 | Trabalho noturno | RECLAMADO (se nega) / RECLAMANTE (se alega adicional diverso) | Art. 818, CLT |
 | Acordo de compensação / banco de horas | RECLAMADO | Art. 818, II, CLT |
 | Cartões de ponto britânicos | RECLAMADO (invalidados, presunção relativa para o reclamante) | Súmula 338, III, TST |
+
+Conte os trabalhadores por estabelecimento e aplique a redação legal do período discutido. Confira eventual dever específico de registrar a jornada, ordem de exibição de registros existentes ou redistribuição judicial do ônus (art. 818, § 1º, da CLT). A prova de fato impeditivo, modificativo ou extintivo alegado cabe à defesa (art. 818, II, da CLT).
 
 ### Verbas Rescisórias e Salariais
 
