@@ -1,15 +1,15 @@
 ---
 name: preaudi
 description: >
-  Prepara audiência de instrução trabalhista e entrega o PAINEL em HTML (um arquivo para abrir no
-  navegador): resumo do caso, incontroversos × controvertidos com ônus da prova, mapa de provas, proposta de acordo
-  (mínimo e máximo) e roteiro de perguntas por depoente. Use SEMPRE que o usuário enviar petição inicial, contestação e demais peças de
-  um processo trabalhista (em PDFs separados ou num PDF único baixado do PJe) e pedir "preparar a
-  audiência", "pré-audiência", "painel", "roteiro de perguntas", "pontos controvertidos", "ônus da prova"
-  ou "mapa de provas", mesmo sem usar essas palavras.
+  Prepara audiências trabalhistas a partir das peças em PDF. Gera painel HTML com controvérsias,
+  ônus da prova, mapa de provas, faixa de acordo e perguntas por depoente.
 ---
 
 # Painel pré-audiência
+
+Use esta skill quando o usuário enviar as peças de um processo trabalhista (em PDFs separados ou
+num PDF único do PJe) e pedir preparação de audiência, painel, roteiro de perguntas, pontos
+controvertidos, ônus da prova ou mapa de provas, mesmo sem usar esses termos.
 
 Recebe as peças de um processo trabalhista e devolve **um arquivo HTML**, o painel. Você grava só um
 JSON; o `scripts/montar.py` o encaixa no modelo `assets/preaudi.html`. **Nunca escreva nem edite HTML.**

@@ -1,5 +1,13 @@
 # Novidades
 
+## 0.8.2
+
+- Atualiza a referência ao art. 74, § 2º, da CLT. O dever geral de registrar a jornada vale para
+  estabelecimentos com mais de 20 trabalhadores, conforme a redação aplicável ao período discutido.
+- Ajusta o exemplo de conciliação para considerar a ausência injustificada de cartões quando a
+  apresentação era devida.
+- Adequa a descrição da skill ao limite de upload do Claude e atualiza o caminho de instalação.
+
 ## 0.8.1
 
 Grafia dos exemplos do formato dos dados: horário, parágrafo e "horas extraordinárias". O painel não muda.

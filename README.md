@@ -48,7 +48,7 @@ abaixo e no `LEIA-ME.md` da pasta.
 
 | Módulo | Para que serve | O que precisa | Situação | Baixar |
 |---|---|---|---|---|
-| [**Pré-audiência**](preaudi/LEIA-ME.md) | Você anexa as peças do processo e recebe um painel em HTML para a audiência de instrução: incontroversos × controvertidos com ônus da prova, mapa de provas e roteiro de perguntas por depoente. | Claude com plano pago (o Pro serve) e execução de código e criação de arquivos ligada | pré-lançamento (grupo de teste) | [preaudi.zip](https://github.com/jaa41/o-cortex/releases/tag/preaudi-v0.8.1) |
+| [**Pré-audiência**](preaudi/LEIA-ME.md) | Você anexa as peças do processo e recebe um painel em HTML para a audiência de instrução: incontroversos × controvertidos com ônus da prova, mapa de provas e roteiro de perguntas por depoente. | Claude com plano pago (o Pro serve) e execução de código e criação de arquivos ligada | pré-lançamento (grupo de teste) | [preaudi.zip](https://github.com/anapires1986/o-cortex/releases/download/preaudi-v0.8.2/preaudi.zip) |
 
 Cada pasta tem um `LEIA-ME.md` com o passo a passo do módulo.
 
@@ -58,7 +58,7 @@ Os módulos que são **skills** do Claude se instalam assim: você envia um arqu
 passa a usá-los em qualquer conversa, sem instalar nada no computador.
 
 1. Abra a aba **Releases** deste repositório (coluna da direita) e baixe o `.zip` do módulo. Não descompacte.
-2. No [claude.ai](https://claude.ai), vá em **Configurações → Capacidades → Skills** e envie o `.zip`.
+2. No [claude.ai](https://claude.ai), abra **Personalizar → Skills**, clique em **+ → Criar skill → Enviar uma skill** e selecione o `.zip`.
 3. Deixe a skill ligada e, numa conversa nova, peça o que o módulo faz (o `LEIA-ME.md` diz como).
 
 O que cada módulo exige (plano do Claude, recursos ligados, programas no computador) está na coluna **O que
