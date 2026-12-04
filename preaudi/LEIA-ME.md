@@ -13,20 +13,24 @@ HTML** para abrir no navegador, no computador ou no tablet da sala de audiência
 
 ## O que você precisa
 
-- Uma conta paga do Claude (o plano Pro serve).
-- Em **Configurações → Capacidades**, a **execução de código e criação de arquivos** ligada.
+- Uma conta no [Claude](https://claude.ai).
+- Em **Configurações → Recursos**, a opção **Criar e editar arquivos** ativada.
 - Nada para instalar no computador.
 
 ## Instalar (uma vez só)
 
-1. Em **Releases** (coluna da direita desta página), baixe o **`preaudi.zip`**. Não descompacte.
-2. No claude.ai, abra **Personalizar → Skills**, clique em **+ → Criar skill → Enviar uma skill** e selecione o `.zip`.
-3. Deixe a skill **ligada**.
+1. Baixe o [`preaudi.zip` 0.8.3](https://github.com/anapires1986/o-cortex/releases/download/preaudi-v0.8.3/preaudi.zip) e mantenha o arquivo compactado.
+2. Na barra lateral do Claude, abra **Plugins → Adicionar → Fazer upload de plugin**.
+3. Selecione o `preaudi.zip` e clique em **Fazer upload**. O **Preaudi** vai aparecer em **Plugins**.
+
+Para atualizar uma instalação existente, renomeie `preaudi.zip` para `preaudi.skill`. Na página do
+**Preaudi**, abra **Mais opções → Enviar nova versão**, selecione o arquivo e clique em **Fazer upload**.
 
 ## Usar
 
-1. Abra uma **conversa nova** e anexe as peças em PDF. **Petição inicial e contestação são obrigatórias**;
-   ajudam a réplica, as atas, o laudo e o rol de testemunhas. Serve de dois jeitos:
+1. Na página do **Preaudi**, clique em **Experimentar em uma conversa** e anexe as peças em PDF.
+   **Petição inicial e contestação são obrigatórias**. A réplica, as atas, o laudo e o rol de testemunhas
+   ajudam a preparar o painel. Você pode anexar os PDFs de dois jeitos.
    - **um PDF por peça**; ou
    - **um PDF só**, baixado do PJe depois de marcar os documentos que interessam.
 2. Escreva: **"Prepare a pré-audiência deste processo."**
@@ -54,4 +58,5 @@ Se faltar peça essencial, ele avisa: envie e peça de novo.
 ## Se algo der errado
 
 - **O painel não saiu:** peça "corrija o JSON e rode de novo o montar.py".
-- **A skill não aparece ou não roda:** confira se a execução de código está ligada e a skill, ativa.
+- Se a skill não aparecer ou não rodar, confira se o **Preaudi** está ativo em **Plugins** e se
+  **Criar e editar arquivos** está ativado em **Configurações → Recursos**.
