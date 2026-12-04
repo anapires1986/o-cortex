@@ -48,7 +48,7 @@ abaixo e no `LEIA-ME.md` da pasta.
 
 | Módulo | Para que serve | O que precisa | Situação | Baixar |
 |---|---|---|---|---|
-| [**Pré-audiência**](preaudi/LEIA-ME.md) | Você anexa as peças do processo e recebe um painel em HTML para a audiência de instrução: incontroversos × controvertidos com ônus da prova, mapa de provas e roteiro de perguntas por depoente. | Claude com plano pago (o Pro serve) e execução de código e criação de arquivos ligada | pré-lançamento (grupo de teste) | [preaudi.zip](https://github.com/anapires1986/o-cortex/releases/download/preaudi-v0.8.2/preaudi.zip) |
+| [**Pré-audiência**](preaudi/LEIA-ME.md) | Você anexa as peças do processo e recebe um painel em HTML para a audiência de instrução: incontroversos × controvertidos com ônus da prova, mapa de provas e roteiro de perguntas por depoente. | Claude com o recurso **Criar e editar arquivos** ativado | pré-lançamento (grupo de teste) | [preaudi.zip (0.8.3)](https://github.com/anapires1986/o-cortex/releases/download/preaudi-v0.8.3/preaudi.zip) |
 
 Cada pasta tem um `LEIA-ME.md` com o passo a passo do módulo.
 
@@ -57,9 +57,13 @@ Cada pasta tem um `LEIA-ME.md` com o passo a passo do módulo.
 Os módulos que são **skills** do Claude se instalam assim: você envia um arquivo `.zip` ao claude.ai uma vez e
 passa a usá-los em qualquer conversa, sem instalar nada no computador.
 
-1. Abra a aba **Releases** deste repositório (coluna da direita) e baixe o `.zip` do módulo. Não descompacte.
-2. No [claude.ai](https://claude.ai), abra **Personalizar → Skills**, clique em **+ → Criar skill → Enviar uma skill** e selecione o `.zip`.
-3. Deixe a skill ligada e, numa conversa nova, peça o que o módulo faz (o `LEIA-ME.md` diz como).
+1. Baixe o `preaudi.zip` pelo link da tabela e mantenha o arquivo compactado.
+2. No [claude.ai](https://claude.ai), abra **Configurações → Recursos** e confira se **Criar e editar arquivos** está ativado.
+3. Na barra lateral, abra **Plugins → Adicionar → Fazer upload de plugin**. Selecione o `preaudi.zip` e clique em **Fazer upload**.
+4. Na página do **Preaudi**, clique em **Experimentar em uma conversa**. Anexe as peças e peça ao Claude que prepare a pré-audiência.
+
+Para atualizar uma instalação existente, renomeie `preaudi.zip` para `preaudi.skill`. Na página do
+**Preaudi**, abra **Mais opções → Enviar nova versão**, selecione o arquivo e clique em **Fazer upload**.
 
 O que cada módulo exige (plano do Claude, recursos ligados, programas no computador) está na coluna **O que
 precisa** da tabela e no `LEIA-ME.md` dele.
